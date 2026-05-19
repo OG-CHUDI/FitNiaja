@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import { Search, Ruler, ShoppingBag, MessageCircle, TrendingUp, Star, ArrowRight, Sparkles } from 'lucide-react';
 import { VENDORS, ORDERS } from '../data';
 import BottomNav from '../components/BottomNav';
+import BrandLogo from '../components/BrandLogo';
 
 const fadeInUp = {
   initial: { opacity: 0, y: 20 },
@@ -21,12 +22,7 @@ export default function ClientHome() {
       <div className="sticky top-0 z-40 fn-glass border-b border-[#1a1a1a]/5">
         <div className="max-w-7xl mx-auto px-4 py-4">
           <div className="flex items-center justify-between">
-            <div className="flex items-center gap-2">
-              <div className="w-8 h-8 bg-[#ff4a1c] rounded-full flex items-center justify-center">
-                <span className="text-white font-bold text-sm">F</span>
-              </div>
-              <span className="font-serif text-lg font-bold">FitNaija</span>
-            </div>
+            <BrandLogo markClassName="h-8 w-8" textClassName="text-lg" />
             <div className="flex items-center gap-3">
               <button
                 onClick={() => navigate('/ai-demo')}

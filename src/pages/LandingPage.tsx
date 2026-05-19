@@ -1,7 +1,8 @@
 import { useNavigate } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Upload, Search, Ruler, Sparkles, Star, CheckCircle } from 'lucide-react';
+import { ArrowRight, Upload, Search, Ruler, Star, CheckCircle } from 'lucide-react';
 import { VENDORS } from '../data';
+import BrandLogo from '../components/BrandLogo';
 
 const fadeInUp = {
   initial: { opacity: 0, y: 40 },
@@ -18,12 +19,7 @@ export default function LandingPage() {
       {/* Navigation */}
       <nav className="fixed top-0 left-0 right-0 z-50 fn-glass border-b border-[#1a1a1a]/10">
         <div className="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="w-8 h-8 bg-[#ff4a1c] rounded-full flex items-center justify-center">
-              <span className="text-white font-bold text-sm">F</span>
-            </div>
-            <span className="font-serif text-xl font-bold text-[#1a1a1a]">FitNaija</span>
-          </div>
+          <BrandLogo markClassName="h-8 w-8" />
           <div className="hidden md:flex items-center gap-8">
             <a href="#problem" className="text-sm font-medium text-[#5c5c5c] hover:text-[#1a1a1a] transition-colors">Problem</a>
             <a href="#solution" className="text-sm font-medium text-[#5c5c5c] hover:text-[#1a1a1a] transition-colors">Solution</a>
@@ -56,10 +52,6 @@ export default function LandingPage() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.8, ease: [0.215, 0.61, 0.355, 1] }}
             >
-              <div className="inline-flex items-center gap-2 bg-[#ff4a1c]/10 text-[#ff4a1c] rounded-full px-4 py-1.5 text-xs font-semibold uppercase tracking-wider mb-6">
-                <Sparkles className="w-3.5 h-3.5" />
-                AI-Powered Tailoring
-              </div>
               <h1 className="font-serif text-5xl md:text-7xl lg:text-8xl font-bold text-[#1a1a1a] leading-[0.95] mb-6">
                 Your Perfect<br />
                 <span className="text-[#ff4a1c]">Fit,</span><br />
@@ -402,12 +394,7 @@ export default function LandingPage() {
         <div className="max-w-7xl mx-auto">
           <div className="grid md:grid-cols-4 gap-12 mb-12">
             <div>
-              <div className="flex items-center gap-2 mb-4">
-                <div className="w-8 h-8 bg-[#ff4a1c] rounded-full flex items-center justify-center">
-                  <span className="text-white font-bold text-sm">F</span>
-                </div>
-                <span className="font-serif text-xl font-bold">FitNaija</span>
-              </div>
+              <BrandLogo inverted markClassName="h-8 w-8" className="mb-4" />
               <p className="text-sm text-[#e8e3d7]/60 leading-relaxed">
                 Nigeria's first AI-powered tailoring marketplace. Connecting clients with master tailors through technology.
               </p>
